@@ -199,5 +199,5 @@ HMM_Viterbi_Project/
 
 ---
 
-Bioinformatics project implementing Hidden Markov Models and the Viterbi Algorithm for gene prediction.
+
 
